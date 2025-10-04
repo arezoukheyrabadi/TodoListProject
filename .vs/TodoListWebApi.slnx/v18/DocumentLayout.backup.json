@@ -1,0 +1,85 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Administrator\\Desktop\\TodoListWebApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EFB6F6ED-DB35-0AE4-3EF7-5A3815AB6C9D}|TodoListWebApi\\TodoListWebApi.csproj|c:\\users\\administrator\\desktop\\todolistwebapi\\todolistwebapi\\controllers\\todolistcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFB6F6ED-DB35-0AE4-3EF7-5A3815AB6C9D}|TodoListWebApi\\TodoListWebApi.csproj|solutionrelative:todolistwebapi\\controllers\\todolistcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3431BA1-0AB7-4373-B795-094187D99CE3}|TodoListWindowsForms\\TodoListWindowsForms.csproj|c:\\users\\administrator\\desktop\\todolistwebapi\\todolistwindowsforms\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3431BA1-0AB7-4373-B795-094187D99CE3}|TodoListWindowsForms\\TodoListWindowsForms.csproj|solutionrelative:todolistwindowsforms\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3431BA1-0AB7-4373-B795-094187D99CE3}|TodoListWindowsForms\\TodoListWindowsForms.csproj|C:\\Users\\Administrator\\Desktop\\TodoListWebApi\\todolistwindowsforms\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B3431BA1-0AB7-4373-B795-094187D99CE3}|TodoListWindowsForms\\TodoListWindowsForms.csproj|solutionrelative:todolistwindowsforms\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4254E3A6-6687-4BC6-AE7D-C1460B35DCDD}|TodoListShared\\TodoListShared.csproj|c:\\users\\administrator\\desktop\\todolistwebapi\\todolistshared\\models\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4254E3A6-6687-4BC6-AE7D-C1460B35DCDD}|TodoListShared\\TodoListShared.csproj|solutionrelative:todolistshared\\models\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TodolistController.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\TodoListWebApi\\TodoListWebApi\\Controllers\\TodolistController.cs",
+              "RelativeDocumentMoniker": "TodoListWebApi\\Controllers\\TodolistController.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\TodoListWebApi\\TodoListWebApi\\Controllers\\TodolistController.cs",
+              "RelativeToolTip": "TodoListWebApi\\Controllers\\TodolistController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T06:04:10.742Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TaskItem.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\TodoListWebApi\\TodoListShared\\Models\\TaskItem.cs",
+              "RelativeDocumentMoniker": "TodoListShared\\Models\\TaskItem.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\TodoListWebApi\\TodoListShared\\Models\\TaskItem.cs",
+              "RelativeToolTip": "TodoListShared\\Models\\TaskItem.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T05:29:25.589Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\TodoListWebApi\\TodoListWindowsForms\\Form1.cs",
+              "RelativeDocumentMoniker": "TodoListWindowsForms\\Form1.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\TodoListWebApi\\TodoListWindowsForms\\Form1.cs",
+              "RelativeToolTip": "TodoListWindowsForms\\Form1.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAACwAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T13:32:32.293Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\TodoListWebApi\\TodoListWindowsForms\\Form1.cs",
+              "RelativeDocumentMoniker": "TodoListWindowsForms\\Form1.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\TodoListWebApi\\TodoListWindowsForms\\Form1.cs [Design]",
+              "RelativeToolTip": "TodoListWindowsForms\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T13:31:16.439Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

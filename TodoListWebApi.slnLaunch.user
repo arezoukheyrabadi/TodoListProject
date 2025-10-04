@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "TodoListWebApi\\TodoListWebApi.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "TodoListWindowsForms\\TodoListWindowsForms.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

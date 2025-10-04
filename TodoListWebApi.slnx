@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="TodoListShared/TodoListShared.csproj" Id="4254e3a6-6687-4bc6-ae7d-c1460b35dcdd" />
+  <Project Path="TodoListWebApi/TodoListWebApi.csproj" />
+  <Project Path="TodoListWindowsForms/TodoListWindowsForms.csproj" Id="b3431ba1-0ab7-4373-b795-094187d99ce3">
+    <BuildDependency Project="TodoListWebApi/TodoListWebApi.csproj" />
+  </Project>
+</Solution>

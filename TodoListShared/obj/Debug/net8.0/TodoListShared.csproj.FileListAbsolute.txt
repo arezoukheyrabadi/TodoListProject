@@ -1,0 +1,11 @@
+C:\Users\Administrator\Desktop\TodoListWebApi\TodoListShared\bin\Debug\net8.0\TodoListShared.deps.json
+C:\Users\Administrator\Desktop\TodoListWebApi\TodoListShared\bin\Debug\net8.0\TodoListShared.dll
+C:\Users\Administrator\Desktop\TodoListWebApi\TodoListShared\bin\Debug\net8.0\TodoListShared.pdb
+C:\Users\Administrator\Desktop\TodoListWebApi\TodoListShared\obj\Debug\net8.0\TodoListShared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\Desktop\TodoListWebApi\TodoListShared\obj\Debug\net8.0\TodoListShared.AssemblyInfoInputs.cache
+C:\Users\Administrator\Desktop\TodoListWebApi\TodoListShared\obj\Debug\net8.0\TodoListShared.AssemblyInfo.cs
+C:\Users\Administrator\Desktop\TodoListWebApi\TodoListShared\obj\Debug\net8.0\TodoListShared.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Desktop\TodoListWebApi\TodoListShared\obj\Debug\net8.0\TodoListShared.dll
+C:\Users\Administrator\Desktop\TodoListWebApi\TodoListShared\obj\Debug\net8.0\refint\TodoListShared.dll
+C:\Users\Administrator\Desktop\TodoListWebApi\TodoListShared\obj\Debug\net8.0\TodoListShared.pdb
+C:\Users\Administrator\Desktop\TodoListWebApi\TodoListShared\obj\Debug\net8.0\ref\TodoListShared.dll
